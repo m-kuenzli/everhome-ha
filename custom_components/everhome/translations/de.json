@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "pick_implementation": { "title": "Anmeldung wählen" },
+      "reauth_confirm": {
+        "title": "Erneut bei everHome anmelden",
+        "description": "everHome akzeptiert die gespeicherte Anmeldung nicht mehr. Melde dich erneut an, damit die Rollos weiter funktionieren."
+      }
+    },
+    "abort": {
+      "already_configured": "everHome ist bereits eingerichtet.",
+      "missing_credentials": "Trage zuerst Client ID und Client Secret deiner everHome-Anwendung ein.",
+      "authorize_url_timeout": "Die everHome-Anmeldeseite hat nicht rechtzeitig geantwortet.",
+      "oauth_error": "everHome hat etwas Unerwartetes zurückgeschickt.",
+      "oauth_failed": "Die Anmeldung bei everHome ist fehlgeschlagen.",
+      "oauth_timeout": "everHome hat nicht rechtzeitig geantwortet.",
+      "oauth_unauthorized": "everHome hat die Anmeldung abgelehnt.",
+      "no_url_available": "Home Assistant hat keine Adresse, an die everHome zurückleiten kann.",
+      "user_rejected_authorize": "Der Zugriff wurde bei everHome nicht erlaubt.",
+      "reauth_successful": "Erneut angemeldet."
+    },
+    "create_entry": { "default": "Bei everHome angemeldet." }
+  },
+  "application_credentials": {
+    "description": "Lege unter {developer_url} eine Anwendung an und trage hier deren Client ID und Client Secret ein. Fragt everHome nach einer Weiterleitungs-Adresse, nimm {redirect_url}."
+  }
+}

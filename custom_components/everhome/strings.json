@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "pick_implementation": { "title": "Pick how to log in" },
+      "reauth_confirm": {
+        "title": "Log in to everHome again",
+        "description": "everHome no longer accepts the stored login. Log in again to keep your shutters working."
+      }
+    },
+    "abort": {
+      "already_configured": "everHome is already set up.",
+      "missing_credentials": "Add your everHome Client ID and Client Secret first.",
+      "authorize_url_timeout": "everHome's login page did not answer in time.",
+      "oauth_error": "everHome sent back something unexpected.",
+      "oauth_failed": "Getting the login from everHome failed.",
+      "oauth_timeout": "everHome did not answer in time.",
+      "oauth_unauthorized": "everHome refused the login.",
+      "no_url_available": "Home Assistant has no address everHome can send you back to.",
+      "user_rejected_authorize": "Access was not allowed on everHome.",
+      "reauth_successful": "Logged in again."
+    },
+    "create_entry": { "default": "Logged in to everHome." }
+  },
+  "application_credentials": {
+    "description": "Create an application at {developer_url}, then enter its Client ID and Client Secret here. If everHome asks for a redirect address, use {redirect_url}."
+  }
+}
